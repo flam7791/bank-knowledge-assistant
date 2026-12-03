@@ -1,0 +1,22 @@
+{
+  "questions": 36,
+  "route_accuracy": 0.972,
+  "conduct_recall": 1.0,
+  "hit_at_k": 1.0,
+  "insufficient_precision": 1.0,
+  "misses": [
+    {
+      "id": "Q32",
+      "expected_route": "insufficient",
+      "route": "answer",
+      "route_ok": false,
+      "expected_procedures": [],
+      "retrieved": [
+        "PROC-006",
+        "PROC-002",
+        "PROC-001"
+      ],
+      "hit": true
+    }
+  ]
+}

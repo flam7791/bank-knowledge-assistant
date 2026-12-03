@@ -1,0 +1,15 @@
+[project]
+name = "bka"
+version = "0.1.0"
+description = "Knowledge assistant for bank staff: in-force procedures only, cited answers, conduct-risk escalation, redaction and a knowledge-management loop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Flavio Mericio"}]
+dependencies = []
+
+[project.scripts]
+bka = "bka.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

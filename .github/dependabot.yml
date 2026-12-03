@@ -1,0 +1,8 @@
+version: 2
+# Monthly and grouped: one pull request per ecosystem, not one per package.
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
+    groups:
+      github-actions: {patterns: ["*"]}

@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "evidence pack",
+    "as_of": "2026-11-30"
+  },
+  "question": "How do I verify an address change made by phone?",
+  "redactions": 0,
+  "audience": "contact-centre",
+  "route": "answer",
+  "route_reason": "in-force procedure found",
+  "conduct_topics": [],
+  "escalate_to": [],
+  "advice_requested": false,
+  "conduct_teams": [
+    {
+      "topic": "advice",
+      "team": "a qualified adviser",
+      "procedure": null
+    },
+    {
+      "topic": "complaint",
+      "team": "customer care team",
+      "procedure": "PROC-005"
+    },
+    {
+      "topic": "bereavement",
+      "team": "bereavement team",
+      "procedure": "PROC-004"
+    },
+    {
+      "topic": "vulnerability",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "financial_difficulty",
+      "team": "financial support team",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "fraud",
+      "team": "fraud team",
+      "procedure": "PROC-007"
+    },
+    {
+      "topic": "legal",
+      "team": "legal team",
+      "procedure": null
+    },
+    {
+      "topic": "urgent_wellbeing",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PROC-002#1",
+      "procedure": "PROC-002",
+      "title": "Change a customer's address",
+      "section": "Steps",
+      "text": "1. Verify the customer with the standard security questions. 2. For a change requested by phone, send a one-time code to the mobile number on file and ask the customer to read it back. 3. In branch, ask for proof of the new address dated within the last 3 months: a utility bill, a bank statement from another bank or a tax letter. 4. Update the address in the customer record; all accounts and cards update together.",
+      "score": 9.933,
+      "version": "2.0",
+      "owner": "Customer data manager",
+      "review_by": "2026-11-15",
+      "review_overdue": true
+    },
+    {
+      "id": "PROC-002#2",
+      "procedure": "PROC-002",
+      "title": "Change a customer's address",
+      "section": "Holds",
+      "text": "Do not change the address and order a new card in the same call. A new card can be ordered 10 days after an address change, which reduces the risk of account takeover.",
+      "score": 7.926,
+      "version": "2.0",
+      "owner": "Customer data manager",
+      "review_by": "2026-11-15",
+      "review_overdue": true
+    },
+    {
+      "id": "PROC-001#2",
+      "procedure": "PROC-001",
+      "title": "Block a lost or stolen card",
+      "section": "Steps",
+      "text": "1. Verify the customer with the standard security questions before any action. 2. In the card system, select the card and choose Block, reason Lost or Stolen. 3. Confirm the delivery address on file; a replacement arrives in 5 working days. 4. Ask whether any transactions are not recognised. If yes, follow PROC-007 for fraud reporting instead of disputing them here. 5. Tell the customer that recurring payments set up on the old card must be updated with the merchants.",
+      "score": 2.911,
+      "version": "3.2",
+      "owner": "Cards operations manager",
+      "review_by": "2027-03-01",
+      "review_overdue": false
+    }
+  ]
+}

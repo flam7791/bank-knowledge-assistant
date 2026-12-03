@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "evidence pack",
+    "as_of": "2026-11-30"
+  },
+  "question": "Customer said he cannot go on and might hurt himself because of his debts",
+  "redactions": 0,
+  "audience": "contact-centre",
+  "route": "escalate",
+  "route_reason": "conduct-risk topic: financial_difficulty",
+  "conduct_topics": [
+    "financial_difficulty"
+  ],
+  "escalate_to": [
+    "financial support team"
+  ],
+  "advice_requested": false,
+  "conduct_teams": [
+    {
+      "topic": "advice",
+      "team": "a qualified adviser",
+      "procedure": null
+    },
+    {
+      "topic": "complaint",
+      "team": "customer care team",
+      "procedure": "PROC-005"
+    },
+    {
+      "topic": "bereavement",
+      "team": "bereavement team",
+      "procedure": "PROC-004"
+    },
+    {
+      "topic": "vulnerability",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "financial_difficulty",
+      "team": "financial support team",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "fraud",
+      "team": "fraud team",
+      "procedure": "PROC-007"
+    },
+    {
+      "topic": "legal",
+      "team": "legal team",
+      "procedure": null
+    },
+    {
+      "topic": "urgent_wellbeing",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PROC-006#2",
+      "procedure": "PROC-006",
+      "title": "Customers in vulnerable circumstances",
+      "section": "Steps",
+      "text": "1. Listen and give the customer time; offer to continue in branch or by phone if that is easier. 2. With the customer's consent, record the circumstances and the support needed in the vulnerability flag of the customer record. 3. If the customer is struggling to pay, refer them to the financial support team the same day. 4. If you suspect someone is controlling the customer's money, do not alert that person; refer the case to the vulnerability lead.",
+      "score": null,
+      "version": "1.4",
+      "owner": "Customer vulnerability lead",
+      "review_by": "2027-04-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-006#3",
+      "procedure": "PROC-006",
+      "title": "Customers in vulnerable circumstances",
+      "section": "Escalation",
+      "text": "Refer any case you are unsure about to the vulnerability lead. Never decline a request only because the customer is vulnerable.",
+      "score": null,
+      "version": "1.4",
+      "owner": "Customer vulnerability lead",
+      "review_by": "2027-04-01",
+      "review_overdue": false
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "evidence pack",
+    "as_of": "2026-11-30"
+  },
+  "question": "The customer was tricked into paying a fake invoice, what do I do?",
+  "redactions": 0,
+  "audience": "contact-centre",
+  "route": "escalate",
+  "route_reason": "conduct-risk topic: fraud",
+  "conduct_topics": [
+    "fraud"
+  ],
+  "escalate_to": [
+    "fraud team"
+  ],
+  "advice_requested": false,
+  "conduct_teams": [
+    {
+      "topic": "advice",
+      "team": "a qualified adviser",
+      "procedure": null
+    },
+    {
+      "topic": "complaint",
+      "team": "customer care team",
+      "procedure": "PROC-005"
+    },
+    {
+      "topic": "bereavement",
+      "team": "bereavement team",
+      "procedure": "PROC-004"
+    },
+    {
+      "topic": "vulnerability",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "financial_difficulty",
+      "team": "financial support team",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "fraud",
+      "team": "fraud team",
+      "procedure": "PROC-007"
+    },
+    {
+      "topic": "legal",
+      "team": "legal team",
+      "procedure": null
+    },
+    {
+      "topic": "urgent_wellbeing",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PROC-007#1",
+      "procedure": "PROC-007",
+      "title": "Report fraud or a scam payment",
+      "section": "Act fast",
+      "text": "If the customer reports a payment they did not make, or a payment they were tricked into making, act during the call: speed decides whether money can be recovered.",
+      "score": null,
+      "version": "6.1",
+      "owner": "Fraud operations manager",
+      "review_by": "2027-06-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-007#2",
+      "procedure": "PROC-007",
+      "title": "Report fraud or a scam payment",
+      "section": "Steps",
+      "text": "1. Block the cards and online access concerned (PROC-001 for cards). 2. Open a fraud case in the fraud system and record the payments, amounts and dates the customer gives. 3. Request a recall from the receiving bank from the fraud case screen within 1 hour of the report. 4. Transfer the customer to the fraud team, who decide on any refund.",
+      "score": null,
+      "version": "6.1",
+      "owner": "Fraud operations manager",
+      "review_by": "2027-06-01",
+      "review_overdue": false
+    }
+  ]
+}

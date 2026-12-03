@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.env
+.env.*
+*.zip
+.DS_Store
+Thumbs.db
+reports/latest/
+data/latest/
+PUSH.md

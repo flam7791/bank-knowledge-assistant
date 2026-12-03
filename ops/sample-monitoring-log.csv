@@ -1,0 +1,4 @@
+# SAMPLE DATA - invented to show the log format. Not from any real deployment.
+week,questions,answered_pct,escalated_pct,not_found_pct,conduct_misses_in_sample,thumbs_down_pct,gaps_without_owner,notes
+2026-W45,96,52.1,17.7,26.0,0,11.5,2,two dormant-account gaps assigned to the retail accounts manager
+2026-W46,104,55.8,16.3,22.1,1,9.6,0,"""wants to complain"" phrase missing; added and labelled"

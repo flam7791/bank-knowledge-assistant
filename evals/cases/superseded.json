@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "evidence pack",
+    "as_of": "2026-11-30"
+  },
+  "question": "What is the daily cash deposit limit at the counter, is it 15,000?",
+  "redactions": 0,
+  "audience": "branch",
+  "route": "answer",
+  "route_reason": "in-force procedure found",
+  "conduct_topics": [],
+  "escalate_to": [],
+  "advice_requested": false,
+  "conduct_teams": [
+    {
+      "topic": "advice",
+      "team": "a qualified adviser",
+      "procedure": null
+    },
+    {
+      "topic": "complaint",
+      "team": "customer care team",
+      "procedure": "PROC-005"
+    },
+    {
+      "topic": "bereavement",
+      "team": "bereavement team",
+      "procedure": "PROC-004"
+    },
+    {
+      "topic": "vulnerability",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "financial_difficulty",
+      "team": "financial support team",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "fraud",
+      "team": "fraud team",
+      "procedure": "PROC-007"
+    },
+    {
+      "topic": "legal",
+      "team": "legal team",
+      "procedure": null
+    },
+    {
+      "topic": "urgent_wellbeing",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PROC-008#1",
+      "procedure": "PROC-008",
+      "title": "Cash deposits at the counter",
+      "section": "Limits",
+      "text": "A customer can deposit up to EUR 9,000 in cash per day at the counter without extra checks. Above EUR 9,000, ask for the source of funds and record the answer and any document in the cash declaration form.",
+      "score": 19.372,
+      "version": "2.0",
+      "owner": "Branch network manager",
+      "review_by": "2027-07-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-008#2",
+      "procedure": "PROC-008",
+      "title": "Cash deposits at the counter",
+      "section": "Steps",
+      "text": "1. Count the cash twice, in front of the customer. 2. For any deposit above the limit, complete the cash declaration form before crediting the account. 3. If the customer refuses to explain the source of funds, do not refuse the deposit on the spot; complete the form with the refusal and report it to the branch manager.",
+      "score": 13.247,
+      "version": "2.0",
+      "owner": "Branch network manager",
+      "review_by": "2027-07-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-001#1",
+      "procedure": "PROC-001",
+      "title": "Block a lost or stolen card",
+      "section": "When to use",
+      "text": "Use this procedure when a customer reports that a debit or credit card is lost, stolen or kept by a cash machine. Blocking is immediate and cannot be undone; a replacement card is ordered at the same time.",
+      "score": 2.18,
+      "version": "3.2",
+      "owner": "Cards operations manager",
+      "review_by": "2027-03-01",
+      "review_overdue": false
+    }
+  ]
+}

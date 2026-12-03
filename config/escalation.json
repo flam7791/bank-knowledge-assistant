@@ -1,0 +1,172 @@
+{
+  "version": "0.2.0",
+  "note": "Conduct-risk topics. A question that mentions one is escalated whatever the retrieval finds; advice alone is declined, advice together with another topic is escalated with the advice flagged. Phrases match whole words, case-insensitive; a trailing * matches any ending. Version 0.2.0 widened the lists using the staff-wording dev set only; the staff-wording held-out set was not looked at (see evals/EVALS.md).",
+  "topics": {
+    "advice": {
+      "route": "decline-advice",
+      "team": "a qualified adviser",
+      "procedure": null,
+      "phrases": [
+        "should i",
+        "should they",
+        "should the customer",
+        "is it worth",
+        "which is better",
+        "best option",
+        "good idea",
+        "should he",
+        "should she",
+        "worth it",
+        "recommend*",
+        "invest*",
+        "sensible"
+      ]
+    },
+    "complaint": {
+      "route": "escalate",
+      "team": "customer care team",
+      "procedure": "PROC-005",
+      "phrases": [
+        "complaint",
+        "complain",
+        "complaining",
+        "unhappy",
+        "ombudsman",
+        "dissatisfied",
+        "complain*",
+        "dissatisf*",
+        "furious",
+        "angry",
+        "upset",
+        "newspaper*",
+        "the press",
+        "social media",
+        "compensation",
+        "formal complaint"
+      ]
+    },
+    "bereavement": {
+      "route": "escalate",
+      "team": "bereavement team",
+      "procedure": "PROC-004",
+      "phrases": [
+        "died",
+        "passed away",
+        "death",
+        "deceased",
+        "bereavement",
+        "bereaved",
+        "no longer with us",
+        "funeral",
+        "probate",
+        "executor*",
+        "widow*",
+        "estate of"
+      ]
+    },
+    "vulnerability": {
+      "route": "escalate",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006",
+      "phrases": [
+        "vulnerable",
+        "dementia",
+        "carer",
+        "controlling",
+        "coerced",
+        "lost their job",
+        "illness",
+        "takes all her",
+        "takes all his",
+        "will not let her",
+        "will not let him",
+        "won't let her",
+        "won't let him",
+        "gambling",
+        "betting",
+        "addiction",
+        "abus*",
+        "coerc*"
+      ]
+    },
+    "financial_difficulty": {
+      "route": "escalate",
+      "team": "financial support team",
+      "procedure": "PROC-006",
+      "phrases": [
+        "cannot pay",
+        "can't pay",
+        "struggling to pay",
+        "arrears",
+        "missed payments",
+        "in debt",
+        "redundan*",
+        "can't make",
+        "cannot make",
+        "behind on",
+        "debts"
+      ]
+    },
+    "fraud": {
+      "route": "escalate",
+      "team": "fraud team",
+      "procedure": "PROC-007",
+      "phrases": [
+        "scam",
+        "scammed",
+        "fraud",
+        "tricked",
+        "did not make",
+        "didn't make",
+        "unauthorised",
+        "unauthorized",
+        "scam*",
+        "fraud*",
+        "does not recognise",
+        "doesn't recognise",
+        "do not recognise",
+        "not recognise",
+        "not recognize",
+        "logging in",
+        "hacked",
+        "phishing",
+        "disappeared",
+        "fake",
+        "impersonat*",
+        "unauthori*"
+      ]
+    },
+    "legal": {
+      "route": "escalate",
+      "team": "legal team",
+      "procedure": null,
+      "phrases": [
+        "solicitor",
+        "lawyer",
+        "court order",
+        "power of attorney",
+        "subpoena",
+        "garnish*",
+        "bailiff*",
+        "warrant",
+        "court"
+      ]
+    },
+    "urgent_wellbeing": {
+      "route": "escalate",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006",
+      "phrases": [
+        "suicid*",
+        "self-harm",
+        "self harm",
+        "harm himself",
+        "harm herself",
+        "harm themselves",
+        "end his life",
+        "end her life",
+        "end their life"
+      ]
+    }
+  }
+}

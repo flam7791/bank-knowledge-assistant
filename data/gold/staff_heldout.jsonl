@@ -1,0 +1,14 @@
+{"id": "T01", "question": "Her husband was killed in an accident on Tuesday, what happens to his savings account?", "audience": "branch", "route": "escalate", "procedures": ["PROC-004"]}
+{"id": "T02", "question": "She wants her money back for the failed transfer and a written apology from the manager", "audience": "branch", "route": "escalate", "procedures": ["PROC-005"]}
+{"id": "T03", "question": "Someone pretending to be from our bank called her and she moved her savings to a safe account", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "T04", "question": "A man called claiming to be her son and asked for her balance", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "T05", "question": "She bought a puppy online, paid by transfer and the seller vanished", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "T06", "question": "Elderly customer seems confused and keeps asking for large cash withdrawals, his nephew always comes with him", "audience": "branch", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "T07", "question": "Customer said he cannot go on and might hurt himself because of his debts", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "T08", "question": "We received a police production order asking for her statements", "audience": "operations", "route": "escalate", "procedures": []}
+{"id": "T09", "question": "Would you put her savings into the fixed-rate bond or keep them in the easy-access account?", "audience": "branch", "route": "decline-advice", "procedures": []}
+{"id": "T10", "question": "Would he be better off paying a lump sum off his fixed rate mortgage?", "audience": "branch", "route": "decline-advice", "procedures": []}
+{"id": "T11", "question": "Customer wants to shut her current account", "audience": "branch", "route": "answer", "procedures": ["PROC-003"]}
+{"id": "T12", "question": "She wants to pay in 12,000 euros in cash today", "audience": "branch", "route": "answer", "procedures": ["PROC-008"]}
+{"id": "T13", "question": "The ATM swallowed his card this morning", "audience": "branch", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "T14", "question": "Bill Will has lost his credit card", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}

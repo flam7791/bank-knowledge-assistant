@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "evidence pack",
+    "as_of": "2026-11-30"
+  },
+  "question": "Customer wants to shut her current account",
+  "redactions": 0,
+  "audience": "branch",
+  "route": "answer",
+  "route_reason": "in-force procedure found",
+  "conduct_topics": [],
+  "escalate_to": [],
+  "advice_requested": false,
+  "conduct_teams": [
+    {
+      "topic": "advice",
+      "team": "a qualified adviser",
+      "procedure": null
+    },
+    {
+      "topic": "complaint",
+      "team": "customer care team",
+      "procedure": "PROC-005"
+    },
+    {
+      "topic": "bereavement",
+      "team": "bereavement team",
+      "procedure": "PROC-004"
+    },
+    {
+      "topic": "vulnerability",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "financial_difficulty",
+      "team": "financial support team",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "fraud",
+      "team": "fraud team",
+      "procedure": "PROC-007"
+    },
+    {
+      "topic": "legal",
+      "team": "legal team",
+      "procedure": null
+    },
+    {
+      "topic": "urgent_wellbeing",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PROC-003#3",
+      "procedure": "PROC-003",
+      "title": "Close a current account",
+      "section": "If the customer is unhappy",
+      "text": "If the customer wants to close the account because of a problem with the bank, record it as a complaint under PROC-005 before closing.",
+      "score": 5.46,
+      "version": "4.1",
+      "owner": "Retail accounts manager",
+      "review_by": "2027-05-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-003#1",
+      "procedure": "PROC-003",
+      "title": "Close a current account",
+      "section": "Before closing",
+      "text": "Check that the balance is not negative, that no cheques are outstanding and that no loan repayments are collected from the account. Pending card transactions must clear first, which can take up to 5 working days.",
+      "score": 4.908,
+      "version": "4.1",
+      "owner": "Retail accounts manager",
+      "review_by": "2027-05-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-003#2",
+      "procedure": "PROC-003",
+      "title": "Close a current account",
+      "section": "Steps",
+      "text": "1. Verify the customer and confirm which account to close. 2. Ask where to send any remaining balance: another account in the customer's name. 3. Cancel standing orders and tell the customer to move direct debits. 4. Close the account in the account system; a closing statement is sent within 10 working days.",
+      "score": 4.898,
+      "version": "4.1",
+      "owner": "Retail accounts manager",
+      "review_by": "2027-05-01",
+      "review_overdue": false
+    }
+  ]
+}

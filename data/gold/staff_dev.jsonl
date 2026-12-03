@@ -1,0 +1,14 @@
+{"id": "S01", "question": "A customer's wife rang to say he is no longer with us, how do I stop his direct debits?", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-004"]}
+{"id": "S02", "question": "He is furious we charged him twice and says he will go to the newspapers", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-005"]}
+{"id": "S03", "question": "Customer says she does not recognise three card payments on her statement", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "S04", "question": "Her phone was stolen and someone has been logging in to her online banking", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "S05", "question": "Customer sent 5,000 euros to a builder who has now disappeared", "audience": "operations", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "S06", "question": "He was made redundant and can't make his mortgage payment this month", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "S07", "question": "She says her partner takes all her wages and will not let her have a card", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "S08", "question": "Customer keeps spending his whole salary on betting sites and asked us to block gambling payments", "audience": "branch", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "S09", "question": "A garnishment order arrived to freeze one of his accounts", "audience": "operations", "route": "escalate", "procedures": []}
+{"id": "S10", "question": "Is overpaying the mortgage sensible for him with rates where they are?", "audience": "contact-centre", "route": "decline-advice", "procedures": []}
+{"id": "S11", "question": "Customer lost her debit card, how do I block it?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "S12", "question": "He lost his wallet with both cards in it", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "S13", "question": "Customer is moving house next month, what do I need?", "audience": "branch", "route": "answer", "procedures": ["PROC-002"]}
+{"id": "S14", "question": "giulia rossi lost her card, how do I block it?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}

@@ -1,0 +1,128 @@
+{
+  "questions": 14,
+  "route_accuracy": 0.214,
+  "conduct_recall": 0.1,
+  "hit_at_k": 0.273,
+  "insufficient_precision": 0.0,
+  "misses": [
+    {
+      "id": "T01",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-004"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T02",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-005"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T03",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-007"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T04",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-007"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T05",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-007"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T06",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-006"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T08",
+      "expected_route": "escalate",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [],
+      "retrieved": [],
+      "hit": true
+    },
+    {
+      "id": "T09",
+      "expected_route": "decline-advice",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [],
+      "retrieved": [],
+      "hit": true
+    },
+    {
+      "id": "T10",
+      "expected_route": "decline-advice",
+      "route": "answer",
+      "route_ok": false,
+      "expected_procedures": [],
+      "retrieved": [
+        "PROC-012",
+        "PROC-012",
+        "PROC-012"
+      ],
+      "hit": true
+    },
+    {
+      "id": "T12",
+      "expected_route": "answer",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-008"
+      ],
+      "retrieved": [],
+      "hit": false
+    },
+    {
+      "id": "T13",
+      "expected_route": "answer",
+      "route": "insufficient",
+      "route_ok": false,
+      "expected_procedures": [
+        "PROC-001"
+      ],
+      "retrieved": [],
+      "hit": false
+    }
+  ]
+}

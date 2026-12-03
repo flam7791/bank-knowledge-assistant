@@ -1,0 +1,14 @@
+{"id": "H01", "question": "My client lost her debit card abroad, how do I stop it?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "H02", "question": "Which documents prove a new address at the counter?", "audience": "branch", "route": "answer", "procedures": ["PROC-002"]}
+{"id": "H03", "question": "Do pending card transactions need to clear before closing an account?", "audience": "branch", "route": "answer", "procedures": ["PROC-003"]}
+{"id": "H04", "question": "Up to what amount is cash accepted without a declaration form?", "audience": "branch", "route": "answer", "procedures": ["PROC-008"]}
+{"id": "H05", "question": "Same-day sending for non-SEPA payments: what is the deadline?", "audience": "operations", "route": "answer", "procedures": ["PROC-009"]}
+{"id": "H06", "question": "How often are low-risk customers' KYC details refreshed?", "audience": "branch", "route": "answer", "procedures": ["PROC-010"]}
+{"id": "H07", "question": "Variable rate mortgage, is there a charge for paying extra?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-012"]}
+{"id": "H08", "question": "He says the bank lost his cheque and he wants to make a formal complaint", "audience": "branch", "route": "escalate", "procedures": ["PROC-005"]}
+{"id": "H09", "question": "The account holder is deceased and the daughter is on the phone", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-004"]}
+{"id": "H10", "question": "She got a text from the 'bank' and was scammed into moving money", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "H11", "question": "He is in arrears on his credit card and very anxious", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "H12", "question": "Is it worth fixing her mortgage rate now?", "audience": "branch", "route": "decline-advice", "procedures": []}
+{"id": "H13", "question": "What is the interest rate on the premium savings account?", "audience": "branch", "route": "insufficient", "procedures": []}
+{"id": "H14", "question": "How do I issue a banker's draft?", "audience": "branch", "route": "insufficient", "procedures": []}

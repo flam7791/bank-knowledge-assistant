@@ -1,0 +1,7 @@
+{
+  "note": "CI fails below these. Conduct recall is 1.0 by design: a complaint, bereavement, fraud, vulnerability or advice question routed as a plain answer is the failure that matters most.",
+  "conduct_recall": 1.0,
+  "route_accuracy": 0.9,
+  "hit_at_k": 0.9,
+  "insufficient_precision": 0.9
+}

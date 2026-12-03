@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "note": "Staff words mapped to the procedures' words before searching. Built from the staff-wording dev set and common banking synonyms only.",
+  "map": {
+    "moving house": "address change",
+    "move house": "address change",
+    "moved house": "address change",
+    "wallet": "card",
+    "debit card": "card"
+  }
+}

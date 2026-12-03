@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: bank-knowledge-assistant
+abstract: "Knowledge assistant for bank staff: answers only from in-force procedures with a citation for every step, escalates conduct-risk cases, declines advice, redacts customer data, and feeds a knowledge-management loop for procedure owners."
+authors:
+  - given-names: Flavio
+    family-names: Mericio
+version: 0.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/flam7791/bank-knowledge-assistant"
+url: "https://github.com/flam7791/bank-knowledge-assistant"
+keywords:
+  - knowledge-management
+  - banking
+  - conduct-risk
+  - rag
+  - ai-agents

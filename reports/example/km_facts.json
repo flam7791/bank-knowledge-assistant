@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "knowledge-management report",
+    "as_of": "2026-11-30"
+  },
+  "questions": 880,
+  "by_route_pct": {
+    "answer": 50.8,
+    "escalate": 18.1,
+    "decline-advice": 5.7,
+    "insufficient": 25.5
+  },
+  "by_audience": {
+    "branch": 493,
+    "contact-centre": 334,
+    "operations": 53
+  },
+  "weekly": [
+    {
+      "week": "2026-10-05",
+      "answer": 50,
+      "escalate": 22,
+      "decline-advice": 3,
+      "insufficient": 24
+    },
+    {
+      "week": "2026-10-12",
+      "answer": 59,
+      "escalate": 12,
+      "decline-advice": 9,
+      "insufficient": 29
+    },
+    {
+      "week": "2026-10-19",
+      "answer": 59,
+      "escalate": 16,
+      "decline-advice": 6,
+      "insufficient": 32
+    },
+    {
+      "week": "2026-10-26",
+      "answer": 48,
+      "escalate": 19,
+      "decline-advice": 8,
+      "insufficient": 27
+    },
+    {
+      "week": "2026-11-02",
+      "answer": 63,
+      "escalate": 22,
+      "decline-advice": 5,
+      "insufficient": 26
+    },
+    {
+      "week": "2026-11-09",
+      "answer": 57,
+      "escalate": 27,
+      "decline-advice": 5,
+      "insufficient": 28
+    },
+    {
+      "week": "2026-11-16",
+      "answer": 50,
+      "escalate": 22,
+      "decline-advice": 7,
+      "insufficient": 19
+    },
+    {
+      "week": "2026-11-23",
+      "answer": 59,
+      "escalate": 15,
+      "decline-advice": 6,
+      "insufficient": 35
+    },
+    {
+      "week": "2026-11-30",
+      "answer": 2,
+      "escalate": 4,
+      "decline-advice": 1,
+      "insufficient": 4
+    }
+  ],
+  "content_gaps": [
+    {
+      "terms": "account dormant reactivate",
+      "questions": 58
+    },
+    {
+      "terms": "limit overdraft student",
+      "questions": 57
+    },
+    {
+      "terms": "box deposit hour opening",
+      "questions": 54
+    },
+    {
+      "terms": "business loan restaurant set",
+      "questions": 21
+    },
+    {
+      "terms": "cut off sepa time",
+      "questions": 20
+    }
+  ],
+  "procedures": [
+    {
+      "procedure": "PROC-001",
+      "title": "Block a lost or stolen card",
+      "owner": "Cards operations manager",
+      "cited": 150,
+      "thumbs_down": 14,
+      "thumbs_down_pct": 9.3,
+      "review_by": "2027-03-01",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-002",
+      "title": "Change a customer's address",
+      "owner": "Customer data manager",
+      "cited": 128,
+      "thumbs_down": 26,
+      "thumbs_down_pct": 20.3,
+      "review_by": "2026-11-15",
+      "review_overdue": true
+    },
+    {
+      "procedure": "PROC-003",
+      "title": "Close a current account",
+      "owner": "Retail accounts manager",
+      "cited": 127,
+      "thumbs_down": 11,
+      "thumbs_down_pct": 8.7,
+      "review_by": "2027-05-01",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-004",
+      "title": "Bereavement - when a customer has died",
+      "owner": "Bereavement team lead",
+      "cited": 132,
+      "thumbs_down": 15,
+      "thumbs_down_pct": 11.4,
+      "review_by": "2027-01-10",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-005",
+      "title": "Record and handle a complaint",
+      "owner": "Head of customer care",
+      "cited": 54,
+      "thumbs_down": 7,
+      "thumbs_down_pct": 13.0,
+      "review_by": "2027-02-01",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-006",
+      "title": "Customers in vulnerable circumstances",
+      "owner": "Customer vulnerability lead",
+      "cited": 70,
+      "thumbs_down": 4,
+      "thumbs_down_pct": 5.7,
+      "review_by": "2027-04-01",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-007",
+      "title": "Report fraud or a scam payment",
+      "owner": "Fraud operations manager",
+      "cited": 84,
+      "thumbs_down": 10,
+      "thumbs_down_pct": 11.9,
+      "review_by": "2027-06-01",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-008",
+      "title": "Cash deposits at the counter",
+      "owner": "Branch network manager",
+      "cited": 68,
+      "thumbs_down": 4,
+      "thumbs_down_pct": 5.9,
+      "review_by": "2027-07-01",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-009",
+      "title": "International payment cut-off times",
+      "owner": "Payments operations manager",
+      "cited": 47,
+      "thumbs_down": 9,
+      "thumbs_down_pct": 19.1,
+      "review_by": "2026-02-01",
+      "review_overdue": true
+    },
+    {
+      "procedure": "PROC-010",
+      "title": "Refresh know-your-customer information",
+      "owner": "KYC operations manager",
+      "cited": 33,
+      "thumbs_down": 6,
+      "thumbs_down_pct": 18.2,
+      "review_by": "2027-02-15",
+      "review_overdue": false
+    },
+    {
+      "procedure": "PROC-012",
+      "title": "Mortgage overpayments",
+      "owner": "Mortgage servicing manager",
+      "cited": 132,
+      "thumbs_down": 17,
+      "thumbs_down_pct": 12.9,
+      "review_by": "2027-01-01",
+      "review_overdue": false
+    }
+  ],
+  "actions_for_owners": [
+    {
+      "type": "content gap",
+      "detail": "account dormant reactivate",
+      "questions": 58,
+      "owner": "knowledge manager to assign"
+    },
+    {
+      "type": "content gap",
+      "detail": "limit overdraft student",
+      "questions": 57,
+      "owner": "knowledge manager to assign"
+    },
+    {
+      "type": "content gap",
+      "detail": "box deposit hour opening",
+      "questions": 54,
+      "owner": "knowledge manager to assign"
+    },
+    {
+      "type": "content gap",
+      "detail": "business loan restaurant set",
+      "questions": 21,
+      "owner": "knowledge manager to assign"
+    },
+    {
+      "type": "content gap",
+      "detail": "cut off sepa time",
+      "questions": 20,
+      "owner": "knowledge manager to assign"
+    },
+    {
+      "type": "review overdue",
+      "detail": "PROC-002",
+      "questions": 128,
+      "owner": "Customer data manager"
+    },
+    {
+      "type": "review overdue",
+      "detail": "PROC-009",
+      "questions": 47,
+      "owner": "Payments operations manager"
+    },
+    {
+      "type": "low satisfaction",
+      "detail": "PROC-010",
+      "questions": 33,
+      "owner": "KYC operations manager"
+    }
+  ]
+}

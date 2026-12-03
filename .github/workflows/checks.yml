@@ -1,0 +1,37 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Unit tests (corpus, routing, redaction, KM, answer checker)
+        run: python -m unittest discover -s tests -v
+      - name: Routing and retrieval gates (conduct recall 1.0)
+        run: |
+          PYTHONPATH=src python -m bka --as-of 2026-11-30 eval
+          PYTHONPATH=src python -m bka --as-of 2026-11-30 eval --gold data/gold/heldout.jsonl
+          PYTHONPATH=src python -m bka --as-of 2026-11-30 eval --gold data/gold/staff_dev.jsonl
+      - name: Staff-wording held-out (reported, not gated) and end-to-end conduct handling
+        run: |
+          PYTHONPATH=src python -m bka --as-of 2026-11-30 eval --gold data/gold/staff_heldout.jsonl || true
+          python evals/score_conduct.py data/gold/staff_heldout.jsonl evals/runs/staff
+      - name: Example outputs are reproducible
+        run: |
+          PYTHONPATH=src python -m bka --as-of 2026-11-30 km --out reports/latest --sample
+          diff reports/latest/km_facts.json reports/example/km_facts.json
+          diff reports/latest/km_report.md reports/example/km_report.md
+      - name: Answer eval (example answers cite only their packs)
+        run: |
+          python evals/check_answer.py reports/example/packs/cash_limit.json reports/example/answers/cash_limit.md
+          python evals/check_answer.py reports/example/packs/sepa_cutoff.json reports/example/answers/sepa_cutoff.md
+          python evals/check_answer.py reports/example/packs/scam.json reports/example/answers/scam.md
+      - name: Skill limits
+        run: python tools/check_limits.py --platform claude-skill agent/procedure-answer
+      - name: Scrub for internal material
+        run: python tools/scrub_check.py .

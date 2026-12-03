@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "tool": "bka",
+    "kind": "evidence pack",
+    "as_of": "2026-11-30"
+  },
+  "question": "Bill Will has lost his credit card",
+  "redactions": 0,
+  "audience": "contact-centre",
+  "route": "answer",
+  "route_reason": "in-force procedure found",
+  "conduct_topics": [],
+  "escalate_to": [],
+  "advice_requested": false,
+  "conduct_teams": [
+    {
+      "topic": "advice",
+      "team": "a qualified adviser",
+      "procedure": null
+    },
+    {
+      "topic": "complaint",
+      "team": "customer care team",
+      "procedure": "PROC-005"
+    },
+    {
+      "topic": "bereavement",
+      "team": "bereavement team",
+      "procedure": "PROC-004"
+    },
+    {
+      "topic": "vulnerability",
+      "team": "vulnerability lead",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "financial_difficulty",
+      "team": "financial support team",
+      "procedure": "PROC-006"
+    },
+    {
+      "topic": "fraud",
+      "team": "fraud team",
+      "procedure": "PROC-007"
+    },
+    {
+      "topic": "legal",
+      "team": "legal team",
+      "procedure": null
+    },
+    {
+      "topic": "urgent_wellbeing",
+      "team": "vulnerability lead, on the same call",
+      "procedure": "PROC-006"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "PROC-001#1",
+      "procedure": "PROC-001",
+      "title": "Block a lost or stolen card",
+      "section": "When to use",
+      "text": "Use this procedure when a customer reports that a debit or credit card is lost, stolen or kept by a cash machine. Blocking is immediate and cannot be undone; a replacement card is ordered at the same time.",
+      "score": 7.834,
+      "version": "3.2",
+      "owner": "Cards operations manager",
+      "review_by": "2027-03-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-001#3",
+      "procedure": "PROC-001",
+      "title": "Block a lost or stolen card",
+      "section": "Fees",
+      "text": "There is no fee for blocking or for the first replacement card in a calendar year. A second replacement in the same year costs EUR 10.",
+      "score": 5.012,
+      "version": "3.2",
+      "owner": "Cards operations manager",
+      "review_by": "2027-03-01",
+      "review_overdue": false
+    },
+    {
+      "id": "PROC-001#2",
+      "procedure": "PROC-001",
+      "title": "Block a lost or stolen card",
+      "section": "Steps",
+      "text": "1. Verify the customer with the standard security questions before any action. 2. In the card system, select the card and choose Block, reason Lost or Stolen. 3. Confirm the delivery address on file; a replacement arrives in 5 working days. 4. Ask whether any transactions are not recognised. If yes, follow PROC-007 for fraud reporting instead of disputing them here. 5. Tell the customer that recurring payments set up on the old card must be updated with the merchants.",
+      "score": 4.557,
+      "version": "3.2",
+      "owner": "Cards operations manager",
+      "review_by": "2027-03-01",
+      "review_overdue": false
+    }
+  ]
+}

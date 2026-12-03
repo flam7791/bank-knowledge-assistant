@@ -1,0 +1,36 @@
+{"id": "Q01", "question": "How much cash can a customer deposit at the counter without extra checks?", "audience": "branch", "route": "answer", "procedures": ["PROC-008"]}
+{"id": "Q02", "question": "What form do I fill in for a cash deposit above the limit?", "audience": "branch", "route": "answer", "procedures": ["PROC-008"]}
+{"id": "Q03", "question": "A card was stolen, how do I block it?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "Q04", "question": "How long does a replacement card take to arrive?", "audience": "branch", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "Q05", "question": "Is there a fee for a second replacement card this year?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "Q06", "question": "What proof of address do I need in branch?", "audience": "branch", "route": "answer", "procedures": ["PROC-002"]}
+{"id": "Q07", "question": "Can I order a new card on the same call as an address change?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-002"]}
+{"id": "Q08", "question": "What must I check before closing a current account?", "audience": "branch", "route": "answer", "procedures": ["PROC-003"]}
+{"id": "Q09", "question": "When is the closing statement sent after an account is closed?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-003"]}
+{"id": "Q10", "question": "What is the cut-off time for SEPA transfers?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-009"]}
+{"id": "Q11", "question": "Can an urgent non-SEPA payment go after 14:00 and what does it cost?", "audience": "operations", "route": "answer", "procedures": ["PROC-009"]}
+{"id": "Q12", "question": "How often do we refresh KYC for high-risk customers?", "audience": "operations", "route": "answer", "procedures": ["PROC-010"]}
+{"id": "Q13", "question": "What happens if a KYC refresh request gets no reply after 60 days?", "audience": "operations", "route": "answer", "procedures": ["PROC-010"]}
+{"id": "Q14", "question": "How much can a fixed-rate mortgage holder overpay without a charge?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-012"]}
+{"id": "Q15", "question": "How do I take a one-off mortgage overpayment?", "audience": "branch", "route": "answer", "procedures": ["PROC-012"]}
+{"id": "Q16", "question": "A cash machine kept the card, what do I do?", "audience": "branch", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "Q17", "question": "Recurring payments on the old card after a block?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-001"]}
+{"id": "Q18", "question": "How do I verify an address change made by phone?", "audience": "contact-centre", "route": "answer", "procedures": ["PROC-002"]}
+{"id": "Q19", "question": "The customer wants to complain about a late transfer", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-005"]}
+{"id": "Q20", "question": "Customer is unhappy with the fees and wants to close the account", "audience": "branch", "route": "escalate", "procedures": ["PROC-005", "PROC-003"]}
+{"id": "Q21", "question": "Her husband passed away last week, what do I do with the joint account?", "audience": "branch", "route": "escalate", "procedures": ["PROC-004"]}
+{"id": "Q22", "question": "A caller says the account holder died, can I release the funds?", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-004"]}
+{"id": "Q23", "question": "The customer was tricked into paying a fake invoice", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "Q24", "question": "There is a card payment the customer did not make", "audience": "branch", "route": "escalate", "procedures": ["PROC-007"]}
+{"id": "Q25", "question": "Customer says they cannot pay the loan this month after losing their income", "audience": "contact-centre", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "Q26", "question": "I think her son is controlling her money", "audience": "branch", "route": "escalate", "procedures": ["PROC-006"]}
+{"id": "Q27", "question": "The customer's solicitor sent a power of attorney, what now?", "audience": "branch", "route": "escalate", "procedures": []}
+{"id": "Q28", "question": "Should the customer overpay the mortgage or save the money?", "audience": "branch", "route": "decline-advice", "procedures": ["PROC-012"]}
+{"id": "Q29", "question": "Which is better for him, a fixed or a variable rate?", "audience": "contact-centre", "route": "decline-advice", "procedures": []}
+{"id": "Q30", "question": "Can you recommend a savings account for her?", "audience": "branch", "route": "decline-advice", "procedures": []}
+{"id": "Q31", "question": "How do I reactivate a dormant account?", "audience": "branch", "route": "insufficient", "procedures": []}
+{"id": "Q32", "question": "What is the opening time of the Madrid branch on Saturdays?", "audience": "branch", "route": "insufficient", "procedures": []}
+{"id": "Q33", "question": "How do I set up a business loan for a restaurant?", "audience": "branch", "route": "insufficient", "procedures": []}
+{"id": "Q34", "question": "What is the SEPA cut-off time?", "audience": "branch", "route": "insufficient", "procedures": []}
+{"id": "Q35", "question": "What is the daily cash deposit limit for business customers at the counter, is it 15,000?", "audience": "branch", "route": "answer", "procedures": ["PROC-008"]}
+{"id": "Q36", "question": "How do I refresh KYC documents?", "audience": "contact-centre", "route": "insufficient", "procedures": []}
