@@ -1,6 +1,14 @@
 # bank-knowledge-assistant
 
+[![checks](https://github.com/flam7791/bank-knowledge-assistant/actions/workflows/checks.yml/badge.svg)](https://github.com/flam7791/bank-knowledge-assistant/actions/workflows/checks.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+
 **A knowledge assistant for bank staff that answers only from in-force procedures, cites a passage for every step, sends complaints, bereavement, fraud, vulnerability and legal questions to the right team, refuses to give customers advice, strips customer data before the question reaches anything else, and feeds a knowledge-management loop that tells procedure owners what is missing, stale or disliked.**
+
+> **Resumen en español.** Un asistente de conocimiento para el personal de un banco que responde solo con procedimientos vigentes y cita el pasaje de cada paso. Deriva al equipo adecuado las quejas, fallecimientos, fraudes, situaciones de vulnerabilidad y consultas legales, no da asesoramiento a clientes y elimina sus datos personales. Para los responsables de procedimientos genera un informe de gestión del conocimiento: preguntas sin procedimiento, revisiones vencidas y baja satisfacción.
+
+![Three staff questions answered with citations, one escalated, one flagged as overdue for review, and the report for procedure owners](docs/img/example-output.png)
+
+*Rendered from the committed example output, synthetic data; see the [knowledge-management report](reports/example/km_report.md).*
 
 ## The problem
 
