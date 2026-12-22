@@ -75,6 +75,8 @@ The answer agent is a Claude skill in [`agent/procedure-answer/`](agent/procedur
 
 ## Running it in production
 
+Intended use, failure modes and human oversight are in the [system card](SYSTEM_CARD.md).
+
 Designed for production; operated as a prototype. [OPERATIONS.md](OPERATIONS.md) sets out the sample operating model: a release gate that includes conduct-risk sign-off, a pilot with one contact-centre team, weekly KM reports to procedure owners, every wrong answer becoming a labelled question, and a runbook for the incidents that matter: a conduct case answered as a routine question, customer data in a log, an answer from a superseded procedure.
 
 ## Design decisions

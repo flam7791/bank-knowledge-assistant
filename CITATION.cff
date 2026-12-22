@@ -6,8 +6,8 @@ abstract: "Knowledge assistant for bank staff: answers only from in-force proced
 authors:
   - given-names: Flavio
     family-names: Mericio
-version: 0.1.0
-date-released: "2026-12-03"
+version: 0.1.1
+date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/flam7791/bank-knowledge-assistant"
 url: "https://github.com/flam7791/bank-knowledge-assistant"

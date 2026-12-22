@@ -33,5 +33,9 @@ jobs:
           python evals/check_answer.py reports/example/packs/scam.json reports/example/answers/scam.md
       - name: Skill limits
         run: python tools/check_limits.py --platform claude-skill agent/procedure-answer
+      - name: Engineering standards (ai-engineering-framework)
+        run: |
+          pip install "git+https://github.com/flam7791/ai-engineering-framework@v0.3.0"
+          aief check --strict .
       - name: Scrub for internal material
         run: python tools/scrub_check.py .
