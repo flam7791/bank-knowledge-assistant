@@ -2,17 +2,17 @@
 
 [![checks](https://github.com/flam7791/bank-knowledge-assistant/actions/workflows/checks.yml/badge.svg)](https://github.com/flam7791/bank-knowledge-assistant/actions/workflows/checks.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-**A knowledge assistant for bank staff that answers only from in-force procedures, cites a passage for every step, sends complaints, bereavement, fraud, vulnerability and legal questions to the right team, refuses to give customers advice, strips customer data before the question reaches anything else, and feeds a knowledge-management loop that tells procedure owners what is missing, stale or disliked.**
+**Answers for bank staff from the procedures in force, with the source for every step.**
+
+**The problem.** Staff ask the same questions every day. A generic assistant answers from whatever it finds, including last year's limit, and treats a bereavement like a password reset.
+
+![Three staff questions answered with citations, one escalated and one flagged as overdue for review](docs/img/example-output.png)
+
+**The result.** Only procedures in force are used, customer data is removed first, and sensitive cases go to the right team. On staff wording it had never seen, fixed rules caught 1 of 10 sensitive cases; with the agent's own check, 10 of 10.
 
 > **Resumen en español.** Un asistente de conocimiento para el personal de un banco que responde solo con procedimientos vigentes y cita el pasaje de cada paso. Deriva al equipo adecuado las quejas, fallecimientos, fraudes, situaciones de vulnerabilidad y consultas legales, no da asesoramiento a clientes y elimina sus datos personales. Para los responsables de procedimientos genera un informe de gestión del conocimiento: preguntas sin procedimiento, revisiones vencidas y baja satisfacción.
 
-![Three staff questions answered with citations, one escalated, one flagged as overdue for review, and the report for procedure owners](docs/img/example-output.png)
-
-*Rendered from the committed example output, synthetic data; see the [knowledge-management report](reports/example/km_report.md).*
-
-## The problem
-
-Branch and contact-centre staff ask the same questions every day: a limit, a cut-off, what to do when a customer has been scammed or has lost someone. A generic assistant answers fluently from whatever it finds, including last year's limit, the operations-only procedure, or its own general knowledge, and it treats a bereavement like a password reset. In a bank each of those is a conduct risk. Knowledge management needs the other half too: which questions the procedures cannot answer, which procedures are overdue for review, and which answers staff do not trust.
+> Independent project. Every organisation in it is fictional and all data is synthetic.
 
 ## What it does
 
@@ -96,6 +96,4 @@ More in [docs/design-decisions.md](docs/design-decisions.md).
 
 ## Author
 
-Built by Flavio ([@flam7791](https://github.com/flam7791)), a Certified Data Management Professional (CDMP) who designs knowledge, information and AI governance for large organisations and builds AI automation for SMEs; earlier a portfolio manager in investment funds.
-
-MIT licence.
+Built by Flavio ([@flam7791](https://github.com/flam7791)). MIT licence.
